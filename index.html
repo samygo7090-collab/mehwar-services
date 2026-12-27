@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مِحور | تصميم وتطوير تجارب رقمية احترافية</title>
+    <meta
+      name="description"
+      content="مِحور — استوديو رقمي يقدم خدمات تصميم وتطوير المواقع، الهوية البصرية، واجهات المستخدم (UI/UX)، والاستشارات الرقمية."
+    />
+    <meta property="og:title" content="مِحور | تصميم وتطوير تجارب رقمية احترافية" />
+    <meta
+      property="og:description"
+      content="نساعد رواد الأعمال والشركات على بناء مواقع سريعة وهويات بصرية متماسكة ومنتجات رقمية جاهزة للنمو."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_AR" />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%230b0c0d'/%3E%3Cpath d='M9 26V18a9 9 0 0 1 18 0v8' fill='none' stroke='%23f3efe7' stroke-width='2.4'/%3E%3Cpath d='M10 13a10 10 0 0 0 16 0' fill='none' stroke='%23cfa55a' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brand-link" aria-label="مِحور - الصفحة الرئيسية">
+          <svg
+            class="brand-mark"
+            viewBox="0 0 36 36"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 28V18a10 10 0 0 1 20 0v10"
+              stroke="#f3efe7"
+              stroke-width="2.1"
+              stroke-linecap="round"
+            />
+            <path
+              d="M8.5 13.5c2.6 5.2 6.1 7.8 9.5 7.8s6.9-2.6 9.5-7.8"
+              stroke="#cfa55a"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">مِحور</span>
+            <span class="brand-sub">استوديو رقمي</span>
+          </span>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي">
+          <ul class="nav-links">
+            <li><a href="#services" class="nav-link" id="nav-services">الخدمات</a></li>
+            <li><a href="#process" class="nav-link" id="nav-process">طريقة العمل</a></li>
+            <li><a href="#about" class="nav-link" id="nav-about">عن مِحور</a></li>
+            <li><a href="#contact" class="nav-link" id="nav-contact">تواصل</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-secondary btn-sm header-cta" id="header-cta-btn">
+            ابدأ مشروعك
+          </a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="فتح القائمة"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#services" class="mobile-nav-link">الخدمات</a></li>
+        <li><a href="#process" class="mobile-nav-link">طريقة العمل</a></li>
+        <li><a href="#about" class="mobile-nav-link">عن مِحور</a></li>
+        <li><a href="#contact" class="mobile-nav-link">تواصل</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary btn-full mobile-nav-link" id="mobile-cta-btn">
+        ابدأ مشروعك الآن
+      </a>
+    </div>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">تصميم وتطوير رقمي متقن</p>
+            <h1 class="hero-title">نصمّم ونبني تجارب رقمية تمنح علامتك حضوراً استثنائياً</h1>
+            <p class="hero-lead">
+              نساعد رواد الأعمال والشركات الطموحة على تحويل أفكارهم إلى مواقع سريعة، وهويات بصرية
+              متماسكة، وواجهات استخدام واضحة تترك انطباعاً يدوم وتُحوّل الزوار إلى عملاء.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary" id="hero-primary-cta">
+                اطلب استشارة مجانية
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M19 12H5M11 6l-6 6 6 6" />
+                </svg>
+              </a>
+              <a href="#services" class="btn btn-secondary" id="hero-secondary-cta">استعرض الخدمات</a>
+            </div>
+
+            <div class="hero-meta" aria-label="مؤشرات الأداء">
+              <div class="hero-stat">
+                <span class="hero-stat-num">+42</span>
+                <span class="hero-stat-label">مشروع رقمي منجز</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-num">98%</span>
+                <span class="hero-stat-label">رضا العملاء</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-num">12</span>
+                <span class="hero-stat-label">يوماً متوسط التسليم</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-frame">
+              <img
+                src="assets/hero-sculpture.jpg"
+                alt="تكوين معماري داكن يجسد التوازن والدقة في تصميم الحلول الرقمية"
+                width="1024"
+                height="768"
+                loading="eager"
+              />
+            </div>
+            <div class="hero-caption">
+              <span>توازن بين الجمال البصري والأداء العملي</span>
+              <span class="hero-caption-code">01 / STUDIO</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section section-alt" id="services">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">ما نقدمه</p>
+              <h2 class="section-title">خدمات مصممة لتدفع عملك خطوة للأمام</h2>
+            </div>
+            <p class="section-desc">
+              نركز على أربع خدمات متكاملة تضمن لك خروج مشروعك بأعلى جودة ممكنة دون تشتت بين عدة
+              جهات تنفيذية.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- Service 1 -->
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-index">01</span>
+                <span class="service-timeline">7 – 14 يوماً</span>
+              </div>
+              <h3 class="service-title">تصميم وتطوير المواقع</h3>
+              <p class="service-desc">
+                مواقع تعريفية وصفحات هبوط سريعة الاستجابة، مبنية بكود نظيف ومهيأة لمحركات البحث
+                وتعمل بسلاسة على جميع الشاشات.
+              </p>
+              <ul class="service-list">
+                <li>تصميم مخصص بالكامل يعكس هوية علامتك</li>
+                <li>أداء عالٍ وسرعة تحميل ممتازة على الموبايل</li>
+                <li>إعدادات SEO الأساسية ونشر مباشر على الدومين</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-price">التكلفة: حسب نطاق المشروع</span>
+                <button
+                  type="button"
+                  class="btn btn-ghost service-request-btn"
+                  id="request-service-web"
+                  data-service="تصميم وتطوير المواقع"
+                >
+                  اطلب الخدمة
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M11 6l-6 6 6 6" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Service 2 -->
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-index">02</span>
+                <span class="service-timeline">10 – 21 يوماً</span>
+              </div>
+              <h3 class="service-title">بناء الهوية البصرية</h3>
+              <p class="service-desc">
+                صياغة حضور بصري متفرد يشمل الشعار والألوان والخطوط ليظهر مشروعك بمظهر متسق وموثوق
+                في كل نقطة تواصل مع جمهورك.
+              </p>
+              <ul class="service-list">
+                <li>تصميم شعار رئيسي وبدائل استخدام مرنة</li>
+                <li>لوحة ألوان وخطوط عربية ولاتينية متناسقة</li>
+                <li>دليل إرشادات استخدام الهوية وملفات جاهزة للطباعة</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-price">التكلفة: باقات مرنة</span>
+                <button
+                  type="button"
+                  class="btn btn-ghost service-request-btn"
+                  id="request-service-brand"
+                  data-service="بناء الهوية البصرية"
+                >
+                  اطلب الخدمة
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M11 6l-6 6 6 6" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Service 3 -->
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-index">03</span>
+                <span class="service-timeline">7 – 18 يوماً</span>
+              </div>
+              <h3 class="service-title">تصميم واجهات المستخدم (UI/UX)</h3>
+              <p class="service-desc">
+                تصميم تجارب استخدام بديهية للتطبيقات والمنصات الرقمية تركز على وضوح المسار وتقليل
+                الاحتكاك لرفع معدل التفاعل والتحويل.
+              </p>
+              <ul class="service-list">
+                <li>تخطيط رحلة المستخدم والهيكل التفاعلي للشاشات</li>
+                <li>نظام تصميم متكامل قابل للتطوير على Figma</li>
+                <li>نموذج تفاعلي جاهز للاختبار والتسليم للمبرمجين</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-price">التكلفة: حسب عدد الشاشات</span>
+                <button
+                  type="button"
+                  class="btn btn-ghost service-request-btn"
+                  id="request-service-uiux"
+                  data-service="تصميم واجهات المستخدم (UI/UX)"
+                >
+                  اطلب الخدمة
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M11 6l-6 6 6 6" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Service 4 -->
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-index">04</span>
+                <span class="service-timeline">3 – 5 أيام</span>
+              </div>
+              <h3 class="service-title">الاستشارات وتحسين الأداء</h3>
+              <p class="service-desc">
+                مراجعة متعمقة لموقعك أو منتجك الرقمي الحالي لاكتشاف فرص تحسين السرعة، وتجربة
+                التصفح، والظهور في محركات البحث.
+              </p>
+              <ul class="service-list">
+                <li>تدقيق شامل لتجربة المستخدم ووضوح العرض</li>
+                <li>تحليل سرعة الأداء واقتراحات تقنية عملية</li>
+                <li>خطة أولويات واضحة للتنفيذ الفوري</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-price">التكلفة: جلسة أو تقرير كامل</span>
+                <button
+                  type="button"
+                  class="btn btn-ghost service-request-btn"
+                  id="request-service-audit"
+                  data-service="الاستشارات وتحسين الأداء"
+                >
+                  اطلب الخدمة
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M19 12H5M11 6l-6 6 6 6" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="section" id="process">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">كيف نعمل</p>
+              <h2 class="section-title">خطوات واضحة من الفكرة حتى الإطلاق</h2>
+            </div>
+            <p class="section-desc">
+              مسار عمل مباشر وشفاف يتيح لك متابعة كل مرحلة والموافقة عليها قبل الانتقال للخطوة
+              التالية.
+            </p>
+          </div>
+
+          <div class="process-grid reveal">
+            <div class="process-step">
+              <span class="process-num">01</span>
+              <h3 class="process-title">الاكتشاف والفهم</h3>
+              <p class="process-desc">
+                نبدأ بجلسة موجزة لفهم أهداف مشروعك، طبيعة جمهورك، والنتيجة التي تسعى لتحقيقها.
+              </p>
+            </div>
+            <div class="process-step">
+              <span class="process-num">02</span>
+              <h3 class="process-title">التخطيط والتصور</h3>
+              <p class="process-desc">
+                نرسم الهيكل الأولي للصفحات والاتجاه البصري المقترح لتراجع التفاصيل قبل التنفيذ.
+              </p>
+            </div>
+            <div class="process-step">
+              <span class="process-num">03</span>
+              <h3 class="process-title">التصميم والتطوير</h3>
+              <p class="process-desc">
+                ننفّذ التصميم بدقة عالية مع التركيز على سرعة التحميل والتجاوب الكامل مع الموبايل.
+              </p>
+            </div>
+            <div class="process-step">
+              <span class="process-num">04</span>
+              <h3 class="process-title">الإطلاق والمتابعة</h3>
+              <p class="process-desc">
+                ننشر الموقع ونختبر كافة الروابط والتفاصيل، مع متابعة فنية لضمان انطلاقة هادئة.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section section-alt" id="about">
+        <div class="container about-grid">
+          <div class="about-media reveal">
+            <img
+              src="assets/studio-craft.jpg"
+              alt="مساحة عمل استوديو مِحور بطابع هادئ ومظلم"
+              width="1280"
+              height="720"
+              loading="eager"
+            />
+          </div>
+
+          <div class="about-content reveal">
+            <p class="eyebrow">عن مِحور</p>
+            <h2 class="section-title" style="margin-bottom: 1.25rem">
+              البساطة المتقنة تصنع الفرق الحقيقي
+            </h2>
+            <p>
+              في مِحور، نؤمن أن الموقع الناجح لا يحتاج إلى ازدحام بصري أو تعقيدات زائدة؛ بل إلى
+              رسالة واضحة، وتصميم متزن، وسرعة تجعل الزائر يشعر بالثقة منذ اللحظة الأولى.
+            </p>
+            <p>
+              نعمل بشكل مباشر مع كل عميل لضمان سرعة التواصل ودقة التنفيذ، بدءاً من صياغة الهيكل
+              وحتى تسليم مشروع جاهز للنمو والتوسع مستقبلاً.
+            </p>
+
+            <ul class="principles-list">
+              <li>
+                <span class="principle-label">تواصل مباشر</span>
+                <span class="principle-text">تحديثات واضحة في كل مرحلة دون وسطاء أو تعقيد.</span>
+              </li>
+              <li>
+                <span class="principle-label">جودة التفاصيل</span>
+                <span class="principle-text">عناية بالخط العربي، التوازن البصري، وتجربة الموبايل.</span>
+              </li>
+              <li>
+                <span class="principle-label">التزام بالموعد</span>
+                <span class="principle-text">جدول زمني محدد وتسليم منظم قابل للتطوير بسهولة.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <p class="eyebrow">تواصل معنا</p>
+            <h2 class="contact-info-title">هل لديك فكرة مشروع؟ لنبدأ الحديث</h2>
+            <p class="contact-info-lead">
+              أرسل تفاصيل مشروعك عبر النموذج أو تواصل مباشرة عبر واتساب أو البريد الإلكتروني، وسنرد
+              عليك خلال يوم عمل واحد.
+            </p>
+
+            <div class="direct-links">
+              <a
+                href="https://wa.me/201000000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D9%90%D8%AD%D9%88%D8%B1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="direct-link"
+                id="whatsapp-direct-link"
+              >
+                <span class="direct-link-meta">
+                  <span class="direct-link-label">واتساب (تجريبي)</span>
+                  <span class="direct-link-value">+20 100 000 0000</span>
+                </span>
+                <svg class="direct-link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </a>
+
+              <a href="mailto:hello@mehwar-demo.com" class="direct-link" id="email-direct-link">
+                <span class="direct-link-meta">
+                  <span class="direct-link-label">البريد الإلكتروني (تجريبي)</span>
+                  <span class="direct-link-value">hello@mehwar-demo.com</span>
+                </span>
+                <svg class="direct-link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="client-name">الاسم</label>
+                  <input
+                    type="text"
+                    id="client-name"
+                    name="name"
+                    placeholder="اكتب اسمك الكامل"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="client-contact">البريد الإلكتروني أو واتساب</label>
+                  <input
+                    type="text"
+                    id="client-contact"
+                    name="contact"
+                    placeholder="name@example.com"
+                    required
+                  />
+                  <span class="field-error" id="error-contact" aria-live="polite"></span>
+                </div>
+
+                <div class="field field-full">
+                  <label for="client-service">الخدمة المطلوبة</label>
+                  <select id="client-service" name="service" required>
+                    <option value="">اختر الخدمة المناسبة</option>
+                    <option value="تصميم وتطوير المواقع">تصميم وتطوير المواقع</option>
+                    <option value="بناء الهوية البصرية">بناء الهوية البصرية</option>
+                    <option value="تصميم واجهات المستخدم (UI/UX)">تصميم واجهات المستخدم (UI/UX)</option>
+                    <option value="الاستشارات وتحسين الأداء">الاستشارات وتحسين الأداء</option>
+                  </select>
+                  <span class="field-error" id="error-service" aria-live="polite"></span>
+                </div>
+
+                <div class="field field-full">
+                  <label for="client-message">نبذة عن مشروعك</label>
+                  <textarea
+                    id="client-message"
+                    name="message"
+                    placeholder="أخبرنا باختصار عن هدف المشروع أو أي تفاصيل تهمك..."
+                    required
+                  ></textarea>
+                  <span class="field-error" id="error-message" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                  إرسال الطلب
+                </button>
+                <p class="form-note">نموذج تجريبي — لا يتم إرسال البيانات إلى خادم خارجي.</p>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-meta">
+          <span>© <span id="current-year">2026</span> مِحور — جميع الحقوق محفوظة.</span>
+          <span>نسخة تجريبية جاهزة لتخصيص الاسم والخدمات وبيانات التواصل.</span>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#process">طريقة العمل</a></li>
+          <li><a href="#about">عن مِحور</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
